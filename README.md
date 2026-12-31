@@ -100,11 +100,7 @@ ai-tool-tracker/
 └── .github/workflows/daily_check.yml   # daily cron automation
 ```
 
-## Resume bullet (edit as needed)
-> Built and deployed an autonomous agent that monitors new AI tool launches daily,
-> uses an LLM (Google Gemini) to generate purpose summaries and categorize each tool,
-> and delivers real-time mobile notifications via Telegram; automated end-to-end with
-> GitHub Actions and deployed a Streamlit dashboard with a custom UI.
+
 
 ## Possible extensions
 - Add Product Hunt's GraphQL API as a second source
